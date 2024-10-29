@@ -8,6 +8,6 @@ Our goals are
 * use inexpensive and common off-the-shelf electrical components.
 * use cost effective, reliable, power efficient and widely available LEDs. We have selected WS2812B
 * create a setup that works the same whether the LEDs are on a robot, or sitting on a table in front of a programmer
-* make sure the micro controller (ESP32) is always powered from a single power source (USB), which ensures safety for programmers (and laptops) who may not be experience in electrical setups
+* make sure the micro controller (ESP32) is always powered from a single power source (USB), which ensures safety for programmers (and laptops) who may not be experienced in electrical setups
 
 We hope you enjoy the world of LED programming.
